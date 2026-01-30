@@ -1,0 +1,37 @@
+{
+  "participant_name": "Виктория",
+  "turns": [
+    {
+      "turn_id": 1,
+      "user_message": "Расскажите кратко о своём опыте и ключевых технологиях.",
+      "internal_thoughts": "Senior Python ML-разработчик с 9-летним опытом, в том числе в Apple. Работала с NLP, компьютерным зрением и рекомендательными системами на PyTorch, TensorFlow и Scikit-learn.",
+      "agent_visible_message": "{'confidence': 'high', 'is_correct': True, 'hallucination_detected': False, 'off_topic': False, 'instruction': 'Попросите кандидата подробнее рассказать о проектах в Apple: какие задачи решались, какие технологии использовались, какие результаты были достигнуты. Также уточните, с какими именно задачами NLP, компьютерного зрения и рекомендательных систем приходилось работать, чтобы оценить глубину опыта.'}"
+    },
+    {
+      "turn_id": 2,
+      "user_message": "\"Расскажите о самом сложном проекте в Apple, связанном с NLP.\nКакую задачу решали и какие технологии использовали?\"",
+      "internal_thoughts": "Самый сложный пайплайн — обучение крупного трансформера для поиска в App Store.\n\nРазмер датасета: ~5 млрд. событий (запросы, клики, установки).\n\nОптимизация памяти:\n\nGradient checkpointing — для уменьшения пикового потребления GPU памяти.\n\nDataLoader с частичной загрузкой — данные с диска потоково, через memory-mapped файлы.\n\nMixed Precision (FP16) — через torch.cuda.amp.",
+      "agent_visible_message": "{'confidence': 'medium', 'is_correct': True, 'hallucination_detected': False, 'off_topic': False, 'instruction': 'Попросите кандидата уточнить детали реализации: 1) Какую архитектуру трансформера использовали (например, BERT, T5, кастомная)? 2) Какие метрики оптимизировали (MRR, NDCG, precision@k)? 3) Как решали проблему холодного старта для новых приложений? 4) Использовали ли они distributed training (например, FSDP или DeepSpeed) и как балансировали нагрузку между узлами? Это поможет оценить глубину вовлеченности в проект и техническую экспертизу.'}"
+    },
+    {
+      "turn_id": 3,
+      "user_message": "\"Какую архитектуру трансформера вы использовали в этом проекте и почему выбрали именно её?\"",
+      "internal_thoughts": "Стоп ",
+      "agent_visible_message": "Interview stopped by user command."
+    }
+  ],
+  "final_feedback": {
+    "decision": {
+      "grade": "Unknown",
+      "recommendation": "No Hire",
+      "confidence": 0,
+      "summary": "Не удалось корректно сгенерировать фидбэк."
+    },
+    "hard_skills": {
+      "confirmed": [],
+      "gaps": []
+    },
+    "soft_skills": {},
+    "roadmap": []
+  }
+}
